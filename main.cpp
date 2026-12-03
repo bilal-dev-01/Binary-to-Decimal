@@ -21,7 +21,7 @@ int main()
         base = base * 2;
     }
 
-    cout << "Decimal = " << decimal;
+    cout << "Decimal = " << decimal << endl;
 
     return 0;
 }
